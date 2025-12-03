@@ -1,50 +1,43 @@
-# <a href="https://www.linkedin.com/in/fortune-gabriel-nkanang-59136421a/">Fortune Nkanang</a> :Forch😇
-
+# <a href="https://www.linkedin.com/in/fortune-gabriel-nkanang-59136421a/">Fortune Nkanang</a> :Forchlight🔥
 
 <a href="https://www.linkedin.com/in/fortune-gabriel-nkanang-59136421a/">
-  <img align="left" alt="Neel's Linkdein" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
+  <img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a>
 <a href="https://github.com/FortuneGN/">
-  <img align="left" alt="Ashwani's Github" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" color="white" />
+  <img align="left" alt="Github" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
 </a>
 <a href="https://www.instagram.com/fortune.dev/">
-  <img align="left" alt="Neel's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
+  <img align="left" alt="Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
 </a>
 
 <br/>
 <br/>
 
-Aꜱᴘɪʀɪɴɢ Cyber Security Analyst | Software Engineering | Blockchain | 
-Open for Internships
+🚀 **Software Engineer | Backend Engineer | AI & Data Enthusiast | Personal Brand Builder**  
+Big Motion. No Motion. We Shine.  
 
+## About Me ::
+I am a tech entrepreneur and software engineer focused on building impactful solutions with modern technologies. My expertise spans **backend development, web APIs, AI engineering, and data analysis**, with a strong foundation in system architecture, problem-solving, and building scalable applications.  
 
-## About ::
-   As a recent Computer Science graduate with First-Class Honours, I have a strong foundation in software development, problem-solving, and system design. I am skilled at initiating new projects from the ground up and working closely with my peers to achieve shared objectives. Through collaboration and teamwork, I have honed my ability to guide group efforts, ensuring alignment with goals and fostering an environment of mutual growth and success.
+Beyond coding, I am actively building **Forchlight**, my personal brand, aimed at showcasing excellence, determination, and creativity in tech. I strive to merge high-quality software engineering with personal branding to stand out as a top 1% developer in Nigeria and globally.  
 
-I am passionate about continuous learning and staying updated with the latest industry trends, which allows me to incorporate modern best practices into my work. My interests lie at the intersection of technology, finance, and artificial intelligence, and I am eager to contribute to innovative projects that make a meaningful impact.
+I enjoy exploring new tech stacks, designing innovative solutions, and contributing to projects that leave a meaningful impact.  
 
-Driven by curiosity and a commitment to excellence, I aim to leverage my skills and experiences to solve complex problems and deliver transformative solutions. I look forward to connecting with like-minded professionals and organizations to collaborate on impactful initiatives and further develop my career in the tech industry.
+## Tech Stack 🔥
+- **Frontend:** HTML, CSS/SCSS, JavaScript, React basics  
+- **Backend:** Python (Django, Flask), Node.js basics, REST & GraphQL APIs  
+- **Database:** PostgreSQL, MySQL, SQLite  
+- **Tools & Others:** Git & GitHub, Docker basics, Kafka, Redis  
+- **AI & Data:** Python ML/AI libraries, data analysis  
 
-## Technologies :fire🔥🔥:
-- HTML/CSS/SCSS
-- Javascript
-- Python
-- Git and Github
-- Django
-- Flask
-- Sqlite
-- MySQL
+## Personal Interests 🎯
+- Playing musical instruments and sports  
+- Exploring tech and new coding stacks 💻  
+- Travel and discovering new locations ✈️  
+- Mentoring and helping others (Altruistic) ✋  
+- Building my personal brand and visibility in tech 👨🏽‍💻  
 
+## Let's Connect 💬
+[![Gmail Badge](https://img.shields.io/badge/-fortune.nkanang@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:fortune.nkanang@gmail.com)](mailto:fortune.nkanang@gmail.com)
 
-## Talking about personal stuff ::
--  My interests are with playing musical instruments, playing sports, relating with people, politics, etc..;
-- While Coding, Listening Music and developing useful code.⭐️
-- Just loved to Explore new Tech Stacks.💻
-- Love to explore new travel locations
-- Always Willing to help (Altruistic). ✋
-- 👨🏽‍💻 I’m currently working on improving my techskill;
-
-##  Let's connect :speech_balloon:
- [![Gmail Badge](https://img.shields.io/badge/-fortune.nkanang@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:fortune.nkanang@gmail.com)](mailto:fortune.nkanang@gmail.com)
-
-⭐️ From Fortune
+⭐️ From **Forchlight**
